@@ -1,0 +1,116 @@
+
+
+.bg-azul{
+    background-color: #003680;
+}
+
+.topbar {
+    padding: 10px !important;
+    border-radius: 230px 100px;
+    transition: all 0.3s ease;
+}
+
+
+
+
+.topbar .top-info {
+    font-size: 15px;
+    line-height: 0;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+}
+
+.top-link a{
+    text-decoration: none;
+
+}
+
+.top-info a{
+    text-decoration: none;
+
+}
+
+.shadow {
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.356) !important;
+}
+.navbar {
+    padding: 15px 0;
+    transition: box-shadow 0.5s ease-in-out, top 0.5s ease-in-out !important; /* Suaviza a sombra e o movimento */
+}
+.fixed-top {
+    transition: top 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+.navbar .navbar-brand img {
+    width: 200px; /* Definindo o tamanho da logo */
+    height: auto;
+}
+
+.navbar-toggler {
+    border: none;
+    background-color: transparent;
+    outline: none;
+}
+
+.navbar-toggler-icon {
+    background-color: white; /* Cor do ícone de menu no mobile */
+}
+
+.navbar-nav .nav-item {
+    margin: 0 15px;
+}
+
+.navbar-nav .nav-link {
+    color: rgb(114, 111, 111) !important; /* Garantir que o texto fique branco */
+    font-size: 18px;
+    font-weight: 300;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #FFD700 !important; /* Cor de destaque no hover */
+    text-decoration: none;
+}
+
+/* Estilo do menu no mobile */
+@media (max-width: 991px) {
+    .navbar-nav {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .navbar-nav .nav-item {
+        margin-bottom: 10px;
+    }
+}
+
+.topbar-hidden {
+    display: none;
+}
+.container-fluid {
+    padding-left: 0;
+    padding-right: 0;
+    background-color: white; /* Cor do ícone de menu no mobile */
+}
+
+
+/* Ajustes gerais do body */
+h1, p {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+
+
+/* Espaçamento extra do menu */
+.navbar-nav {
+    margin-left: auto;
+}
+
+.navbar-collapse {
+    justify-content: flex-end;
+}
